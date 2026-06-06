@@ -1,0 +1,6 @@
+pack_id,chemistry,soh,cycle_count,age_years,cosmetic_score,mass_kg,realized_grade
+PACK-0001,NCA,32.3,3123,7.3,4,137.2,D
+PACK-0002,NMC,69.0,267,7.2,3,308.6,B
+PACK-0003,LFP,25.1,1214,1.5,2,308.4,D
+PACK-0004,NMC,41.7,3779,4.7,5,327.6,C
+PACK-0005,NMC,69.1,967,2.9,4,558.0,B

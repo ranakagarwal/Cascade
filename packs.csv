@@ -1,0 +1,6 @@
+pack_id,soh,chemistry,cycle_count,grade
+PACK-001,78.5,NMC,1450,B
+PACK-002,92.1,LFP,800,A
+PACK-003,45.3,NCA,3200,C
+PACK-004,67.8,NMC,2100,B
+PACK-005,88.2,LFP,1100,A
